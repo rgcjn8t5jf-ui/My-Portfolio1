@@ -1,0 +1,77 @@
+body {
+    font-family: sans-serif;
+    margin: 30px;
+    background: #0a0a0a;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+
+    background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='5'/></filter><rect width='200' height='200' filter='url(%23n)' opacity='0.04'/></svg>");
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+    color: rgb(255, 255, 255);
+    text-shadow: 0 1px 1px rgb(255, 255, 255);
+
+}
+
+.profile {
+    width: 180px;
+    border-radius: 20%;
+     box-shadow: 0 0px 100px rgba(255, 255, 255, 0.2)
+
+}
+
+.highlight {
+    color: #88a4b8;
+}
+
+.section {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 
+    0 0 8px rgba(255, 255, 255, 0.35),
+    0 0 15px rgba(255, 255, 255, 0.25),
+    0 0 25px rgba(255, 255, 255, 0.15);
+}
+
+table {
+    table-layout: fixed;
+    width: 100%;
+    word-wrap: break-word;
+    padding: 10px;
+}
+
+th {
+    border-radius: 10px;
+    border: 1px solid black
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+a {
+    color: #0077cc;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    color: grey;
+}
